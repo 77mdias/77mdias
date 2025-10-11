@@ -1,15 +1,6 @@
 ## 
 
-<h1 align<!-- Presentation -->
-<p>
-  Hi 👋, I'm Jean! A passionate Full Stack Developer and Systems Analysis student from Brazil.
-
-  - 🎒🏫 I'm currently studying Systems Analysis and Development at Unoeste <img align="center" alt="html5" src="https://github.com/77mdias/77mdias/assets/168132247/e933be5b-f1e1-4349-918c-75211728b397" width="20px"/>
-
-  - 🔭💻 I am actively developing modern web applications with Next.js, TypeScript, and Prisma. My current focus is on full-stack development with containerized solutions.
-
-  - 🚀 Working with: Next.js 14, TypeScript, Node.js, Prisma + PostgreSQL, TailwindCSS + SASS, Docker & NextAuth.js
-</p>">HELLOW!  Welcome to my PORTFOLIO</h1>
+<h1 align="center">HELLO! Welcome to my PORTFOLIO</h1>
 
 - 🎒🏫 - Today I am studying Systems Analysis and Development and Full Stack Development
 - 💻🚀 - Currently focused on Next.js, TypeScript, Prisma + PostgreSQL, and Docker
@@ -23,12 +14,26 @@
 
 <!-- Presentation -->
 <p>
-  Hi 👋, I'm Jean! A passionate Systems Analysis and Development student from Brazil.
+  Hi 👋, I'm Jean! A passionate Full Stack Developer and Systems Analysis student from Brazil.
 
-  - 🎒🏫 I’m currently studying Systems Analysis and Development at Unoeste <img align="center" alt="html5" src="https://github.com/77mdias/77mdias/assets/168132247/e933be5b-f1e1-4349-918c-75211728b397" width="20px"/>
+  - 🎒🏫 I'm currently studying Systems Analysis and Development at Unoeste <img align="center" alt="html5" src="https://github.com/77mdias/77mdias/assets/168132247/e933be5b-f1e1-4349-918c-75211728b397" width="20px"/>
 
-  - 🔭💻 I am looking for my first job opportunity. My dream is to one day work as Developer Full Stack.
+  - 🔭💻 I am actively developing modern web applications with Next.js, TypeScript, and Prisma. My current focus is on full-stack development with containerized solutions.
+
+  - 🚀 Working with: Next.js 14, TypeScript, Node.js, Prisma + PostgreSQL, TailwindCSS + SASS, Docker & NextAuth.js
 </p>
+
+## 🚀 Current Tech Stack
+<div align="center">
+  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white"/>
+  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
+  <img alt="Prisma" src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white"/>
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
+  <img alt="TailwindCSS" src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white"/>
+  <img alt="SASS" src="https://img.shields.io/badge/SASS-CC6699?style=for-the-badge&logo=sass&logoColor=white"/>
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white"/>
+</div>
 
 <!-- Dropdown -->
 <details>
