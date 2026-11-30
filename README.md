@@ -1,102 +1,81 @@
-## 
-
-<h1 align="center">HELLO! Welcome to my PORTFOLIO</h1>
-
-- 🎒🏫 - Today I am studying Systems Analysis and Development and Full Stack Development
-- 💻🚀 - Currently focused on Next.js, TypeScript, Prisma + PostgreSQL, and Docker
--  📧💻 - Contact my email: jean.77mdiasdev@gmail.com
-
-
-<div id="user-content-toc">
-  <ul align="center">
-    <summary><h1 style="display: inline-block">Hello World</h1></summary>
-</div>
-
-<!-- Presentation -->
-<p>
-  Hi 👋, I'm Jean! A passionate Full Stack Developer and Systems Analysis student from Brazil.
-
-  - 🎒🏫 I'm currently studying Systems Analysis and Development at Unoeste <img align="center" alt="html5" src="https://github.com/77mdias/77mdias/assets/168132247/e933be5b-f1e1-4349-918c-75211728b397" width="20px"/>
-
-  - 🔭💻 I am actively developing modern web applications with Next.js, TypeScript, and Prisma. My current focus is on full-stack development with containerized solutions.
-
-  - 🚀 Working with: Next.js 14, TypeScript, Node.js, Prisma + PostgreSQL, TailwindCSS + SASS, Docker & NextAuth.js
+<p align="center">
+  <a href="https://77code.com.br">
+    <img src="./assets/banner.svg" alt="DIAS77 — Jean Dias · Creative Developer · Full Cycle & AI" width="100%" />
+  </a>
 </p>
 
-## 🚀 Current Tech Stack
-<div align="center">
-  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white"/>
-  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-  <img alt="Prisma" src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white"/>
-  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img alt="TailwindCSS" src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white"/>
-  <img alt="SASS" src="https://img.shields.io/badge/SASS-CC6699?style=for-the-badge&logo=sass&logoColor=white"/>
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white"/>
-</div>
-
-<!-- Dropdown -->
-<details>
-  <summary>👨‍💻 More about me</summary>
-
-  - 💬 I'm 20 years old, currently living in Brazil. I've been developing my skills in modern web development, focusing on full-stack applications with Next.js and TypeScript. I have experience building complex applications with authentication systems, database design with Prisma, and containerization with Docker. My recent projects include a comprehensive barbershop booking system with role-based authentication, appointment management, and voucher systems.
-
-  - ⚡ I enjoy reading, whether it's a good book, manga, or comics, as well as watching movies and playing games! I believe that our personal interests contribute to a more refined perception of things and problem-solving. Currently passionate about modern web architecture and scalable applications. \o/
-</details>
-
-<!-- Links -->
-[![Youtube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@77mdias)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/77mdias/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jeancmdias/)
- <a href = "mailto:jean.77mdiasdev@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
- <a href="https://discord.gg/8kmqWwad" target="_blank"><img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" target="_blank"></a> 
-
-<!-- GithubStats -->
-![VariableBee GitHub stats](https://github-readme-stats.vercel.app/api?username=77mdias&variablebee&show_icons=true&theme=gotham)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=77mdias)](https://github.com/77mdias/github-readme-stats)
-
-<!-- Portfolio -->
-## Portfolio:
-- [Barbershop Next.js - Full Stack Booking System](https://github.com/77mdias/barbershop-next) - Next.js 14, TypeScript, Prisma, PostgreSQL, NextAuth.js, Docker
-- [DevLinks - link shortener](https://github.com/77mdias/devlinks)
-- [Finanças Pessoais - HTML, CSS, JS & WebPack](https://github.com/77mdias/financas-pessoais-v3)
-- [Calculator classic - JavaScript](https://github.com/77mdias/Calculadora)
-- [Landing Page - Deadpool & Wolverine Movie](https://github.com/77mdias/DeadPool---Wolverine-Movie)
-- [Page Sing Up and Login - HTML / CSS & JS](https://github.com/77mdias/loginsingup)
-
-<!-- GIF -->
-<p align="left">
-  <img align="center" src="https://github.com/VariableBee/VariableBee/assets/77739311/4e9f41af-6b57-49a7-b15a-74322e96b4d7" alt="Imagem">
+<p align="center">
+  <a href="https://77code.com.br"><img src="https://img.shields.io/badge/PORTFOLIO-77code.com.br-c4231c?style=flat-square&labelColor=0d0d0d" alt="Portfolio: 77code.com.br" /></a>
+  <a href="https://www.linkedin.com/in/jeancmdias/"><img src="https://img.shields.io/badge/LINKEDIN-jeancmdias-26221d?style=flat-square&labelColor=0d0d0d" alt="LinkedIn: jeancmdias" /></a>
+  <a href="mailto:jean.77mdiasdev@gmail.com"><img src="https://img.shields.io/badge/EMAIL-jean.77mdiasdev%40gmail.com-26221d?style=flat-square&labelColor=0d0d0d" alt="Email: jean.77mdiasdev@gmail.com" /></a>
+  <a href="https://wa.me/5518988125925"><img src="https://img.shields.io/badge/WHATSAPP-+55_18_98812--5925-26221d?style=flat-square&labelColor=0d0d0d" alt="WhatsApp: +55 18 98812-5925" /></a>
 </p>
 
-## 🔥 Skills
+I'm **Jean Carlos Moreira Dias** (**DIAS77**), a developer based in Presidente Prudente (SP), Brazil, studying Systems Analysis and Development at UNOESTE. Before writing software, I spent three years working behind a retail sales counter, where I learned to listen to what business owners actually need and explain technical choices without jargon.
 
-<!-- Skills: Programming Languages -->
-  <div style="flex-basis: 48%;">
-    <h3>Programming Languages & Core Technologies</h3>
-    <img align="center" alt="TypeScript" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg">
-    <img align="center" alt="JavaScript" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-    <img align="center" alt="Node.js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg">
-    <img align="center" alt="HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-    <img align="center" alt="CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  </div>
-  
-  <!-- Skills: Frameworks & Libraries -->
-  <div style="flex-basis: 48%;">
-    <h3>Frameworks & Libraries</h3>
-    <img align="center" alt="Next.js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg">
-    <img align="center" alt="React" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-    <img align="center" alt="TailwindCSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-plain.svg">
-    <img align="center" alt="Sass" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg">
-    <img align="center" alt="Prisma" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/prisma/prisma-original.svg">
-  </div>
+I build and ship products across the full cycle: motion-rich web interfaces, SaaS backends, AI and WhatsApp automations, recurring billing, and self-hosted Linux/Cloudflare infrastructure.
 
-  <!-- Skills: Tools & Database -->
-  <div style="flex-basis: 48%;">
-    <h3>Tools & Database</h3>
-    <img align="center" alt="Docker" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg">
-    <img align="center" alt="PostgreSQL" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg">
-    <img align="center" alt="Git" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg">
-    <img align="center" alt="VSCode" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg">
-    <img align="center" alt="Linux" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg">
-  </div>
+---
+
+### Selected Case Files
+
+| Case | Problem & Solution | Links |
+| :--- | :--- | :--- |
+| <sub>`CASE 01`</sub><br>**CriptEnv** | **Zero-knowledge secret manager for developers and teams.** Encrypts `.env` secrets on the client with `AES-256-GCM` before anything reaches the API. Ships a Python CLI on PyPI, a web dashboard, blob versioning, audit logs, and CI workflows.<br><sub>`Python` · `FastAPI` · `Next.js` · `TypeScript` · `PostgreSQL` · `Docker` · `Cloudflare`</sub> | [Live](https://criptenv.77mdevseven.tech)<br>[GitHub](https://github.com/77mdias/criptenv)<br>[PyPI](https://pypi.org/project/criptenv/) |
+| <sub>`CASE 02`</sub><br>**AtelieSys** | **Multi-tenant booking and financial SaaS for beauty studios.** Gives each studio its own booking link, an AI assistant on the official WhatsApp Cloud API, Pix deposits via Stripe Connect, and per-service profit margin calculation.<br><sub>`Next.js` · `TypeScript` · `PostgreSQL` · `Stripe Connect` · `WhatsApp Cloud API` · `OpenAI` · `Docker`</sub> | [Live](https://ateliesys.tech) |
+| <sub>`CASE 03`</sub><br>**AutoGiro** | **Mobile-first PWA SaaS for independent car dealerships.** Covers phone-side inventory management, public store catalogs, driver's-license financing requests, and recurring team plans via Asaas running on Cloudflare Workers.<br><sub>`Next.js 16` · `vinext` · `Cloudflare Workers` · `TypeScript` · `Drizzle ORM` · `Supabase` · `Better Auth`</sub> | [Live](https://autogiro.wdias.tech)<br>[GitHub](https://github.com/77mdias/autogiro) |
+| <sub>`CASE 04`</sub><br>**Case&nbsp;File&nbsp;77** | **Interactive noir-manga developer portfolio (`77code`).** Custom ink-and-halftone design system, scroll-pinned scenes, a 3D CSS screen helix, and an edge AI guide powered by Claude on Cloudflare Workers.<br><sub>`React 19` · `TypeScript` · `Vite` · `GSAP` · `Lenis` · `Cloudflare Workers` · `Claude API`</sub> | [Live](https://77code.com.br)<br>[GitHub](https://github.com/77mdias/77code) |
+| <sub>`CASE 05`</sub><br>**RANGE77** | **Valorant match telemetry tracker and AI coach.** Normalizes Riot `VAL-MATCH-V1` match payloads into a 3-layer coaching contract (exact metrics, rank benchmarks, and pre-computed hooks) so the LLM stays accurate on low token budgets.<br><sub>`Next.js` · `TypeScript` · `Vitest` · `Docker` · `Vercel`</sub> | [Prototype](https://range77.vercel.app)<br>[GitHub](https://github.com/77mdias/range77) |
+| <sub>`CASE 06`</sub><br>**Lene&nbsp;Studio** | **Mobile-first website for a hair salon in Presidente Prudente.** Includes a before/after comparison slider, moderated WhatsApp reviews, strict security headers (`HSTS` preload, `CSP`), and automated CI/CD.<br><sub>`Next.js 16` · `Tailwind CSS 4` · `GitHub Actions` · `Vercel`</sub> | [Live](https://lenestudiobeauty.vercel.app)<br>[GitHub](https://github.com/77mdias/lenestudiobeauty) |
+
+### More Repositories & Labs
+
+- **[flowlyssxz](https://github.com/77mdias/flowlyssxz)** — Web motion-design lab and AI agent skill that inspects reference videos and live sites to extract design tokens, motion curves, and frame-by-frame timelines.
+- **[FinFlow](https://github.com/77mdias/finflow)** — Recurring expense and virtual credit-card cycle tracker (`Next.js 16`, `Prisma 7`, `PostgreSQL`, `Better Auth`, `Vitest`).
+- **[Central do Correspondente](https://github.com/77mdias/central-do-correspondente)** — Mortgage pipeline, document checklist, and commission tracker for banking correspondents (`React`, `Hono`, `Cloudflare Workers`, `PostgreSQL` with RLS).
+- **[Barbershop Next](https://github.com/77mdias/barbershop-next)** ([Demo](https://barbershop-next-omega.vercel.app)) — Full-stack booking system with role-based dashboards (admin, barber, client), vouchers, and real-time chat (`Next.js 15`, `TypeScript`, `Prisma`).
+- **[Pen Tracking Demo](https://github.com/77mdias/pen-tracking-demo)** ([Demo](https://pen-tracking-demo.jean-carlos3.workers.dev)) — Interactive 3D product experience built with `React Three Fiber`, `Three.js`, and `GSAP` on Cloudflare Workers.
+
+---
+
+### GitHub Activity
+
+<p align="center">
+  <a href="https://github.com/77mdias?tab=repositories">
+    <img height="170" src="https://github-stats-extended.vercel.app/api?username=77mdias&show_icons=true&include_all_commits=true&rank_icon=github&bg_color=f3f0e8&title_color=c4231c&text_color=0d0d0d&icon_color=c4231c&border_color=0d0d0d&ring_color=c4231c" alt="Jean Dias's GitHub stats" />
+  </a>
+  <a href="https://github.com/77mdias?tab=repositories">
+    <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=77mdias&layout=compact&langs_count=8&bg_color=f3f0e8&title_color=c4231c&text_color=0d0d0d&border_color=0d0d0d" alt="Most used languages" />
+  </a>
+</p>
+
+---
+
+### Tools I Use
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vite,tailwind,html,css,threejs,nodejs,python,fastapi,postgres,supabase,prisma&perline=15" alt="TypeScript, JavaScript, React, Next.js, Vite, Tailwind CSS, HTML, CSS, Three.js, Node.js, Python, FastAPI, PostgreSQL, Supabase, Prisma" />
+    <br />
+    <img src="https://skillicons.dev/icons?i=docker,cloudflare,workers,vercel,linux,bash,nginx,git,github,githubactions,vitest,vscode,figma&perline=15" alt="Docker, Cloudflare, Cloudflare Workers, Vercel, Linux, Bash, Nginx, Git, GitHub, GitHub Actions, Vitest, VS Code, Figma" />
+  </a>
+</p>
+
+### Stack & Practices
+
+- **Frontend & Motion:** `TypeScript`, `React 19`, `Next.js` (App Router & `vinext`), `Vite`, `Tailwind CSS`, `GSAP` (`ScrollTrigger`), `Lenis`, `Three.js` / `React Three Fiber`.
+- **Backend & Data:** `Python` (`FastAPI`), `Node.js`, `Hono`, `PostgreSQL` (RLS, triggers, `pgTAP`), `Supabase`, `Prisma`, `Drizzle ORM`, `Better Auth`, client-side `AES-256-GCM`.
+- **AI & Billing:** `Anthropic Claude` & `OpenAI` APIs (structured outputs & prompt caching), `WhatsApp Cloud API`, `Stripe` (Billing & Connect Pix), `Asaas`, `Resend`, `n8n`.
+- **Infrastructure & Quality:** `Docker` (containerized dev & prod), `Cloudflare` (Workers, R2, Hyperdrive, Turnstile), `Linux VPS`, `GitHub Actions` (CI/CD & self-hosted runners), `Vitest`, `Playwright`, secrets managed via [CriptEnv](https://github.com/77mdias/criptenv).
+
+---
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/77mdias/77mdias/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/77mdias/77mdias/output/github-snake.svg" />
+  <img alt="Snake eating Jean Dias's GitHub contribution grid" src="https://raw.githubusercontent.com/77mdias/77mdias/output/github-snake.svg" />
+</picture>
+
+<p align="center">
+  <sub><b>END OF FILE · 終</b> — Presidente Prudente, SP · <a href="https://77code.com.br">77code.com.br</a></sub>
+</p>
